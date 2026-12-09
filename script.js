@@ -91,7 +91,7 @@
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (!reduced) window.setTimeout(() => document.getElementById('home').scrollIntoView({behavior:'smooth'}), 60);
       screen.setAttribute('aria-hidden', 'true');
-    }, 1200);
+    }, 1700);
   }
   envelope.addEventListener('click', openInvitation);
   envelope.addEventListener('keydown', event => {

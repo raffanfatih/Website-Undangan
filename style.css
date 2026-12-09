@@ -223,6 +223,7 @@ a {
   place-items: center;
   font-size: 17px;
   transition: opacity 0.3s;
+  line-height: 1;
 }
 
 .envelope-corner {
@@ -265,6 +266,7 @@ a {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.2em;
+  text-indent: 0.2em;
   color: #e2cc91;
   margin: 0;
 }
@@ -401,6 +403,7 @@ a {
   font-size: 16px;
   text-transform: uppercase;
   letter-spacing: 0.19em;
+  text-indent: 0.19em;
   font-weight: 700;
 }
 
@@ -699,6 +702,7 @@ a {
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 0.16em;
+  text-indent: 0.16em;
   margin-top: 11px;
   color: #d5ddd5;
 }
@@ -707,7 +711,7 @@ a {
   font: 24px var(--serif);
   color: var(--gold);
   align-self: flex-start;
-  padding-top: 2px;
+  padding-top: clamp(6px, 1.5vw, 12px);
 }
 
 .count-message {
@@ -755,6 +759,7 @@ a {
   place-items: center;
   color: var(--jade);
   font-size: 22px;
+  line-height: 1;
 }
 
 .event-label {
@@ -797,7 +802,8 @@ a {
   color: var(--gold);
   width: 24px;
   text-align: center;
-  line-height: 1.3;
+  line-height: 1;
+  margin-top: 2px;
 }
 
 .event-location {
@@ -931,10 +937,17 @@ a {
   margin-top: 31px;
 }
 
+.star-pattern,
+  .closing-ornament {
+    text-indent: 0.5em;
+  }
+
 .closing-ornament.bottom {
-  margin: 34px 0 0;
-  font-size: 25px;
-}
+    margin: 34px 0 0;
+    font-size: 25px;
+    letter-spacing: 0;
+    text-indent: 0;
+  }
 
 .footer {
   display: flex;
@@ -1097,9 +1110,10 @@ a {
   }
 
   .count-unit span {
-    font-size: 8px;
-    letter-spacing: 0.1em;
-  }
+  font-size: 8px;
+  letter-spacing: 0.1em;
+  text-indent: 0.1em;
+}
 
   .count-separator {
     font-size: 20px;
