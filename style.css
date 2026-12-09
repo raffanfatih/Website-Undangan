@@ -829,24 +829,22 @@ a {
 }
 
 
-/*Visualisaasi Peta*/
-.map-art::before,
-.map-art::after {
-  content: "";
-  position: absolute;
-  background: #d8cda7;
-  height: 8px;
-  width: 140%;
-  left: -20%;
-  top: 53%;
-  transform: rotate(-22deg);
-  border: 1px solid #eee9d7;
+/* Visualisasi Peta */
+.map-art {
+  min-height: 260px;
+  position: relative;
+  overflow: hidden;
+  background-color: #e7e8da;
 }
 
-.map-art::after {
-  transform: rotate(39deg);
-  top: 36%;
-  height: 5px;
+.map-art iframe {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
 }
 
 
