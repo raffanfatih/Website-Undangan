@@ -828,29 +828,8 @@ a {
   box-shadow: 0 20px 55px #263b3210;
 }
 
-/* Visualisasi Peta */
-.map-art {
-  min-height: 260px;
-  position: relative;
-  overflow: hidden;
-  background-color: #e7e8da;
-  background-image:
-    linear-gradient(30deg, transparent 46%, #c4ceba 47%, #c4ceba 49%, transparent 50%),
-    linear-gradient(120deg, transparent 43%, #c4ceba 44%, #c4ceba 46%, transparent 47%),
-    linear-gradient(0deg, transparent 70%, #d5d9c8 71%, #d5d9c8 74%, transparent 75%);
-  background-size: 160px 130px, 180px 160px, 100% 85px;
-}
 
-.map-art iframe {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
-}
-
+/*Visualisaasi Peta*/
 .map-art::before,
 .map-art::after {
   content: "";
@@ -870,49 +849,6 @@ a {
   height: 5px;
 }
 
-.map-ring {
-  position: absolute;
-  z-index: 1;
-  border: 1px solid rgba(40, 102, 83, 0.27);
-  border-radius: 50%;
-  left: 50%;
-  top: 49%;
-  transform: translate(-50%, -50%);
-}
-
-.ring-a {
-  width: 125px;
-  height: 125px;
-}
-
-.ring-b {
-  width: 175px;
-  height: 175px;
-}
-
-.map-pin {
-  position: absolute;
-  z-index: 2;
-  left: 50%;
-  top: 45%;
-  transform: translate(-50%, -50%);
-  color: var(--emerald);
-  font-size: 43px;
-  text-shadow: 0 3px 5px #fff;
-}
-
-.map-caption {
-  position: absolute;
-  z-index: 2;
-  left: 50%;
-  top: 69%;
-  transform: translateX(-50%);
-  white-space: nowrap;
-  font-size: 9px;
-  letter-spacing: 0.2em;
-  color: var(--jade);
-  font-weight: 700;
-}
 
 /* Info Alamat & Tombol Maps */
 .location-info {
