@@ -115,3 +115,45 @@
     revealItems.forEach(item => item.classList.add('visible'));
   }
 })();
+
+// Auto-pause musik saat pindah tab, pindah window, atau keluar halaman
+(() => {
+  const music = document.getElementById('backgroundMusic');
+  const audioToggle = document.getElementById('audioToggle');
+  if (!music) return;
+
+  let wasPlayingBeforeLeave = false;
+
+  const pauseOnLeave = () => {
+    if (!music.paused) {
+      wasPlayingBeforeLeave = true;
+      music.pause();
+      if (audioToggle) audioToggle.classList.add('is-muted');
+    }
+  };
+
+  const resumeOnReturn = () => {
+    if (wasPlayingBeforeLeave && !document.hidden) {
+      wasPlayingBeforeLeave = false;
+      music.play().then(() => {
+        if (audioToggle) audioToggle.classList.remove('is-muted');
+      }).catch(() => {});
+    }
+  };
+
+  // Saat pindah tab / minimize / kunci layar HP
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      pauseOnLeave();
+    } else {
+      resumeOnReturn();
+    }
+  });
+
+  // Saat pindah ke window / aplikasi lain
+  window.addEventListener('blur', pauseOnLeave);
+  window.addEventListener('focus', resumeOnReturn);
+
+  // Saat menutup tab atau keluar dari halaman
+  window.addEventListener('pagehide', pauseOnLeave);
+})();
