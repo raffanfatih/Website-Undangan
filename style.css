@@ -933,10 +933,26 @@ a {
 }
 
 .family-name {
-  font: 600 29px var(--serif);
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font: 600 29px / 1.3 var(--serif);
   color: var(--emerald);
   margin-top: 31px;
+}
+
+.family-prefix {
+  font-size: 27px; 
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.family-amp {
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--gold);
+  line-height: 1.1;
 }
 
 .star-pattern,
