@@ -1,25 +1,31 @@
-# Undangan Syukuran Khitanan Arturo Al Abqari Nasi
+# Undangan Digital — Syukuran Khitanan Arturo
 
-Website undangan satu halaman berbasis HTML, CSS, dan JavaScript murni. Tidak memerlukan backend atau proses build.
+Website undangan digital statis untuk acara Syukuran Khitanan **Arturo Al Abqari Nasi** yang dibangun menggunakan HTML, CSS, dan Vanilla JavaScript tanpa *framework*.
 
-## Menjalankan secara lokal
+🌐 **Live Website:** https://undangan-arturo.vercel.app
 
-Buka `index.html` langsung di browser. Untuk pengujian lokal melalui server statis, dari folder proyek jalankan:
+## Fitur Utama
 
-```sh
-python3 -m http.server 8000
-```
+- **Amplop Pembuka Interaktif:** Animasi amplop 3D saat diketuk sebelum masuk ke halaman utama undangan.
+- **Musik Latar Otomatis:** Pemutaran audio instrumental dengan tombol *mute/unmute* serta *auto-pause* saat pengguna berpindah tab atau keluar dari halaman.
+- **Hitung Mundur (Countdown):** Penghitung waktu mundur otomatis menuju hari acara (WIB / UTC+7).
+- **Integrasi Google Maps:** Peta lokasi interaktif (*embed*) lengkap dengan tombol navigasi langsung ke Google Maps.
+- **Responsif & Aksesibel:** Menyesuaikan tampilan desktop maupun *mobile*, dilengkapi animasi *scroll reveal* dan dukungan `prefers-reduced-motion`.
 
-Lalu buka [http://localhost:8000](http://localhost:8000).
+## Teknologi yang Digunakan
 
-## Foto Arturo
+- **HTML5, CSS3, & Vanilla JavaScript**
+- **Google Fonts:** Playfair Display, DM Sans, & Amiri
+- **Ikon:** Phosphor Icons (https://phosphoricons.com/)
+- **Deployment:** Vercel
 
-Foto yang disertakan berada di `assets/arturo.jpg`. Untuk menggantinya, letakkan foto lain dengan nama `arturo.jpg` di folder `assets/` (atau ubah atribut `src` pada elemen foto di `index.html`). Jika file tidak ada atau gagal dibaca, placeholder tetap ditampilkan.
+## Struktur Proyek
 
-## Musik instrumental
-
-Musik bersifat opsional. Letakkan file MP3 bernama `music-instrumental.mp3` di `assets/`, sehingga path lengkapnya menjadi `assets/music-instrumental.mp3`. Musik akan dicoba diputar setelah amplop diketuk, dan dapat di-mute/unmute lewat ikon speaker. Jika file belum tersedia, undangan tetap berfungsi dan kontrol audio memberi tahu bahwa musik belum tersedia. Untuk mengganti nama file, ubah `src` pada elemen `<audio>` di `index.html`.
-
-## Deploy ke Vercel atau Netlify
-
-Unggah folder `arturo-invitation` sebagai proyek static site atau hubungkan repository yang berisi folder tersebut. Atur folder proyek/root directory ke `arturo-invitation`; tidak diperlukan build command, dan output/publish directory adalah folder yang sama (`.`). Pastikan `index.html`, `style.css`, `script.js`, dan folder `assets/` ikut di-deploy. Pada Vercel, pilih preset **Other** tanpa build command; pada Netlify, kosongkan build command dan gunakan `.` sebagai publish directory.
+```text
+.
+├── index.html
+├── style.css
+├── script.js
+└── assets/
+    ├── arturo.jpg
+    └── music-instrumental.mp3
