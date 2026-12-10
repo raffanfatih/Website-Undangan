@@ -10,7 +10,7 @@
   let audioAvailable = true;
 
   // Event time is expressed with an explicit WIB offset (UTC+7).
-  const eventTime = new Date('2026-12-24T13:00:00+07:00').getTime();
+  const eventTime = new Date('2026-12-24T12:00:00+07:00').getTime();
   const eventDayEnd = new Date('2026-12-25T00:00:00+07:00').getTime();
   const countNodes = {
     days: document.getElementById('days'), hours: document.getElementById('hours'),
