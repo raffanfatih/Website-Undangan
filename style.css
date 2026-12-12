@@ -574,6 +574,18 @@ a {
   background: #e8e1ce;
 }
 
+.photo-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.45s ease-in-out;
+}
+
+.photo-track .portrait {
+  flex: 0 0 100%;
+  min-width: 100%;
+}
+
 .photo-fallback {
   width: 100%;
   height: 100%;
@@ -937,7 +949,7 @@ a {
   flex-direction: column;
   align-items: center;
   gap: 2px;
-  font: 600 29px / 1.3 var(--serif);
+  font: 600 27px / 1.3 var(--serif);
   color: var(--emerald);
   margin-top: 31px;
 }
@@ -1152,6 +1164,17 @@ a {
   }
 }
 
+.family-name {
+    font-size: 22px; /* Desktop: 29px */
+  }
+
+  .family-prefix {
+    font-size: 20px; /* Desktop: 27px */
+  }
+
+  .family-amp {
+    font-size: 18px; /* Desktop: 24px */
+  }
 
 /* ==========================================================================
    15. AKSESIBILITAS (REDUCED MOTION)

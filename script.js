@@ -157,3 +157,38 @@
   // Saat menutup tab atau keluar dari halaman
   window.addEventListener('pagehide', pauseOnLeave);
 })();
+
+// Auto-slide carousel foto profil
+(() => {
+  const track = document.getElementById('photoTrack');
+  if (!track) return;
+
+  const slides = track.querySelectorAll('.portrait');
+  if (slides.length <= 1) return;
+
+  // Duplikat foto pertama di paling akhir agar transisi loop mulus
+  const firstClone = slides[0].cloneNode(true);
+  firstClone.removeAttribute('id');
+  track.appendChild(firstClone);
+
+  let index = 0;
+  const totalSlides = slides.length;
+  const intervalMs = 2000; // 1000 ms = 1 detik tiap foto
+
+  window.setInterval(() => {
+    if (document.hidden) return; // Jeda saat pengguna pindah tab
+
+    index += 1;
+    track.style.transition = 'transform 0.45s ease-in-out';
+    track.style.transform = `translateX(-${index * 100}%)`;
+
+    // Reset diam-diam ke awal setelah sampai di foto duplikat
+    if (index >= totalSlides) {
+      window.setTimeout(() => {
+        track.style.transition = 'none';
+        index = 0;
+        track.style.transform = 'translateX(0)';
+      }, 450); // Samakan dengan durasi transition CSS (0.45s = 450ms)
+    }
+  }, intervalMs);
+})();
