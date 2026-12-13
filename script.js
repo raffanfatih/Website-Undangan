@@ -173,7 +173,7 @@
 
   let index = 0;
   const totalSlides = slides.length;
-  const intervalMs = 2000; // 1000 ms = 1 detik tiap foto
+  const intervalMs = 2500; // 2500 ms = 2,5 detik tiap foto
 
   window.setInterval(() => {
     if (document.hidden) return; // Jeda saat pengguna pindah tab

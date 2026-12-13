@@ -27,5 +27,6 @@ Website undangan digital statis untuk acara Syukuran Khitanan **Arturo Al Abqari
 ├── style.css
 ├── script.js
 └── assets/
-    ├── arturo.jpg
+    ├── arturo1.jpeg
+    ├── arturo2.jpeg
     └── music-instrumental.mp3
